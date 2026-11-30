@@ -1,0 +1,8 @@
+by\alfabank\pages\MainPage.class
+by\alfabank\steps\ExchangeSteps.class
+by\alfabank\BaseTest.class
+by\alfabank\tests\MainPageTest.class
+by\alfabank\steps\Hooks.class
+by\alfabank\tests\RunCucumberTest.class
+by\alfabank\tests\ExchangePageTest.class
+by\alfabank\pages\ExchangePage.class
