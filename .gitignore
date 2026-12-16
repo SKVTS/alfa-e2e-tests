@@ -1,4 +1,5 @@
 target/
+build/
 .idea/
 *.iml
-selenoid/
+.DS_Storeselenoid/
