@@ -28,7 +28,6 @@
             <groupId>io.cucumber</groupId>
             <artifactId>cucumber-java</artifactId>
             <version>7.15.0</version>
-            <scope>test</scope>
         </dependency>
 
         <!-- Интеграция Cucumber с JUnit 5 Platform -->
@@ -36,7 +35,6 @@
             <groupId>io.cucumber</groupId>
             <artifactId>cucumber-junit-platform-engine</artifactId>
             <version>7.15.0</version>
-            <scope>test</scope>
         </dependency>
 
         <!-- JUnit Platform Suite API (для запуска) -->
@@ -47,10 +45,18 @@
             <scope>test</scope>
         </dependency>
 
+        <!-- API JUnit — нужен в main (assertTrue в steps) -->
         <dependency>
             <groupId>org.junit.jupiter</groupId>
-            <artifactId>junit-jupiter</artifactId>
-            <version>${junit.version}</version>
+            <artifactId>junit-jupiter-api</artifactId>
+            <version>5.10.2</version>
+        </dependency>
+
+        <!-- Движок JUnit — остаётся test-scope -->
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter-engine</artifactId>
+            <version>5.10.2</version>
             <scope>test</scope>
         </dependency>
     </dependencies>
